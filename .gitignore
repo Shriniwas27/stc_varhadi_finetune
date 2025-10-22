@@ -1,0 +1,5 @@
+XTTS_v2.0_original_model_files/
+finetune.py
+venv/
+datasets/
+wandb/
