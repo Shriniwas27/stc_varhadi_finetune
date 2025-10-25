@@ -36,8 +36,7 @@ print("Output path:", OUT_PATH)
 CHECKPOINTS_OUT_PATH = os.path.join(OUT_PATH, "XTTS_v2.0_original_model_files")
 os.makedirs(CHECKPOINTS_OUT_PATH, exist_ok=True)
 
-# DVAE files
-DVAE_CHECKPOINT_LINK = "https://coqui.gateway.scarf.sh/hf-coqui/XTTS-v2/main/dvae.pth"
+# DVAE filesDVAE_CHECKPOINT_LINK = "https://coqui.gateway.scarf.sh/hf-coqui/XTTS-v2/main/dvae.pth"
 MEL_NORM_LINK = "https://coqui.gateway.scarf.sh/hf-coqui/XTTS-v2/main/mel_stats.pth"
 
 DVAE_CHECKPOINT = os.path.join(CHECKPOINTS_OUT_PATH, os.path.basename(DVAE_CHECKPOINT_LINK))
@@ -102,7 +101,7 @@ SPEAKER_REFERENCE = r"C:\Users\shrin\OneDrive\Documents\abcdef\datasets\wavs\var
 
 config = GPTTrainerConfig(
     run_eval=True,
-    epochs = 1000, # assuming you want to end training manually w/ keyboard interrupt
+    epochs = 1000, 
     output_path=OUT_PATH,
     model_args=model_args,
     run_name=RUN_NAME,
